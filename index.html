@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online-Autocar-purchase-Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+<body class="min-h-screen bg-black">
+    <div class="h-screen w-screen flex justify-center items-center">
+        <div class=" h-160 w-256 bg-white flex">
+            <div class="h-full w-60 flex flex-col px-4 py-5">
+                <h1 class="text-3xl font-bold">C<span class="text-[#FF6665]">a</span>rs</h1>
+                <div class="h-10 w-48 rounded-xl bg-[#FF6665] text-white my-10 cursor-pointer hover:font-bold">
+                    <p class="py-2 px-4"><i class="fa-solid fa-table-columns mr-2"></i>Dashboard</p>
+                </div>
+
+                <ul class="flex flex-col gap-4 h-60 text-[#9F9F9F] mb-32 cursor-pointer">
+                    <li class="h-10 w-42 hover:text-gray-700 hover:border"><i class="fa-regular fa-user"></i>Assets</li>
+                    <li class="h-10 w-42 hover:text-gray-700 hover:border"><i class="fa-solid fa-car"></i> Booking</li>
+                    <li class="h-10 w-42 hover:text-gray-700 hover:border"><i class="fa-solid fa-bag-shopping"></i> Sell
+                        Cars</li>
+                    <li class="h-10 w-42 hover:text-gray-700 hover:border"><i class="fa-solid fa-cart-shopping"></i> Buy
+                        Cars</li>
+                    <li class="h-10 w-42 hover:text-gray-700 hover:border"><i class="fa-solid fa-scissors"></i>Services
+                    </li>
+                    <li class="h-10 w-42 hover:text-gray-700 hover:border"><i
+                            class="fa-regular fa-calendar"></i>Calender</li>
+                </ul>
+                <div class="h-20 text-[#9F9F9F] flex flex-col gap-4">
+                    <p class="cursor-pointer"><i class="fa-solid fa-gear"></i> Settings</p>
+                    <p class="cursor-pointer"><i class="fa-solid fa-arrow-right-to-bracket"></i> Log out</p>
+                </div>
+            </div>
+
+
+            <div class="h-full w-232 flex flex-col">
+                <div class="h-15 w-full flex items-center justify-between px-10">
+                    <div
+                        class="h-8 w-60  bg-[#F5F4F7] text-sm flex items-center gap-4 px-4 border-none text-gray-700 rounded-sm">
+                        <i class="fa-solid fa-magnifying-glass text-gray-400"></i><input type="text"
+                            placeholder="Search or type" class=" outline-none "></div>
+                    <div class="flex items-center gap-4 ">
+                        <i class="fa-regular fa-bell cursor-pointer"></i>
+                        <div class="h-8 w-8 border rounded-2xl"><img class="rounded-2xl" src="./assets/face.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <div class="bg-[#F1F1F1] h-145 w-200 px-4 ">
+                    <div class="h-24 flex justify-between w-full py-5">
+                        <div>
+                            <h1 class="text-3xl font-bold">Welcome back, Max</h1>
+                            <p class="text-xs pt-2">Here's what's happening with your store today</p>
+                        </div>
+                        <div class="border h-10 w-50 flex items-center justify-between px-2.5 bg-white border-none rounded-xl mr-10  text-sm">
+                            <div>Show Status:
+                                <span class="font-semibold">Yearly</span>
+                               
+                            </div>
+                             <i class="fa-solid fa-angle-down text-gray-400"></i>
+                        </div>
+                        <!-- <input type="number" placeholder="Show stats: Yearly" class="h-10 w-40 border px-2"> -->
+                    </div>
+                    <div class="h-60 w-full flex items-center gap-45">
+                        <div class="h-55 w-100 border bg-[#FBD9D9] border border-none rounded-xl px-4 py-4 ">
+                            <h1 class="text-2xl">2022 Mercedes Benz</h1>
+                            <img class="h-60 w-90" src="./assets/car1.avif" alt="">
+                        </div>
+                        <div class="flex flex-col gap-3 mr-5">
+                            <div class="h-25 w-45 flex rounded-s-lg">
+                                <div class="h-full w-15 bg-[#D8D4DC] rounded-s-lg text-center">
+                                    <h2 class="text-sm">Range 25%</h2>
+                                    <p class="text-xs text-[#78757D]">market average is $16.224</p>
+                                    <div class="h-10"></div>
+                                </div>
+                                <div><img class="h-full w-25" src="./assets/car2.png" alt=""></div>
+                            </div>
+                            <div class="h-25 w-45 flex  rounded-s-lg">
+                                <div class="h-full w-16 bg-[#D8D4DC] rounded-s-lg text-center ">
+                                    <h2>Range 25%</h2>
+                                    <p class="text-xs text-[#78757D] rounded-s-lg text-center">market average is $16.224
+                                    </p>
+                                </div>
+                                <div><img class="h-25  w-25" src="./assets/car3.png" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="h-16 w-full flex justify-between items-center">
+                        <h2 class="text-2xl font-semibold">Trending Cars</h2>
+                        <div class="flex w-60 gap-3">
+                            <div class="border rounded-3xl h-8 w-20 text-center">
+                                <select>
+                                    <option value="">New</option>
+                                    <option value="">Old</option>
+                                </select>
+                            </div>
+                            <div class="border rounded-3xl h-8 w-25 text-center">
+                                <select>
+                                    <option value="">Toyota</option>
+                                    <option value=""></option>
+                                </select>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="h-50 w-full  flex justify-between pr-3 gap-4">
+
+                        <div class="h-45 w-65 rounded-t-lg bg-[#E0C7FF] p-4">
+                            <div class="h-10 w-full flex ">
+                                <div class="mr-18">
+                                    <p class="text-[12px] font-semibold">Porshe 718 Cayman S</p>
+                                    <span class="text-xs text-[#806C91]">Coupe</span>
+                                </div>
+                                   <i class="fa-solid fa-heart text-red-400"></i>
+                            </div>
+                            <img class="h-22 w-40 ml-8" src="./assets/car-4.png" alt="">
+                            <div class="flex text-sm justify-between">
+                                <div class="text-[#806C91] flex gap-4 text-sm">
+                                    <div>
+                                        <i class="fa-regular fa-user  text-[#A370E6] "></i>
+                                        <span>4</span>
+                                    </div>
+                                    <div>
+                                        <i class="fa-solid fa-share h-5 w-5"></i>
+                                        <span class="text-[#806C91]">Manual</span>
+                                    </div>
+                                </div>
+
+                                <p>$400<span class="text-[#806C91]">/d</span></p>
+                            </div>
+                        </div>
+
+                        <div class="h-45 w-65 rounded-t-lg bg-[#FFC6C7] p-4 ">
+                            <div class="h-10 w-full flex ">
+                                <div class="mr-18">
+                                    <p class="text-[12px] font-semibold">Porshe 718 Cayman S</p>
+                                    <span class="text-xs text-[#806C91]">Coupe</span>
+                                </div>
+                                <i class="fa-regular fa-heart text-gray-400"></i>
+                            </div>
+                            <img class="h-22 w-40 ml-8" src="./assets/car5.png" alt="">
+                            <div class="flex text-sm justify-between">
+                                <div class="text-[#806C91] flex gap-4 text-sm">
+                                    <div>
+                                        <i class="fa-regular fa-user  text-[#A370E6] "></i>
+                                        <span>4</span>
+                                    </div>
+                                    <div>
+                                        <i class="fa-solid fa-share h-5 w-5"></i>
+                                        <span class="text-[#806C91]">Manual</span>
+                                    </div>
+                                </div>
+
+                                <p>$400<span class="text-[#806C91]">/d</span></p>
+                            </div>
+                        </div>
+
+
+                        <div class="h-45 w-65 rounded-t-lg bg-[#FFF4CD] p-4">
+                            <div class="h-10 w-full flex ">
+                                <div class="mr-18">
+                                    <p class="text-[12px] font-semibold">Porshe 718 Cayman S</p>
+                                    <span class="text-xs text-[#806C91]">Coupe</span>
+                                </div>
+                               <i class="fa-solid fa-heart text-red-500"></i>
+                            </div>
+                            <img class="h-22 ml-8" src="./assets/car6.png" alt="">
+                            <div class="flex text-sm justify-between">
+                                <div class="text-[#806C91] flex gap-4 text-sm">
+                                    <div>
+                                        <i class="fa-regular fa-user  text-[#A370E6] "></i>
+                                        <span>4</span>
+                                    </div>
+                                    <div>
+                                        <i class="fa-solid fa-share h-5 w-5"></i>
+                                        <span class="text-[#806C91]">Manual</span>
+                                    </div>
+                                </div>
+
+                                <p>$400<span class="text-[#806C91]">/d</span></p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html
